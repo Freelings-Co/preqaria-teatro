@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preqaria - Cia. de Teatro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <!-- Elemento do cursor personalizado -->
+    <div class="custom-cursor"></div>
+
+    <!-- Botu00e3o de voltar ao topo -->
+    <div id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.webp" alt="Preqaria">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#companhia">Companhia</a></li>
+                    <li><a href="#espetaculos">Espetáculos</a></li>
+                    <li><a href="#centro-cultural">Centro Cultural</a></li>
+                    <li><a href="#escola-arte">Escola de Arte</a></li>
+                    <li><a href="#empresarial">Formação de Público</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu">
+        <div class="close-menu" id="close-menu"></div>
+        <ul>
+            <li><a href="#companhia">Companhia</a></li>
+            <li><a href="#espetaculos">Espetáculos</a></li>
+            <li><a href="#centro-cultural">Centro Cultural</a></li>
+            <li><a href="#escola-arte">Escola de Arte</a></li>
+            <li><a href="#empresarial">Formação de Público</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </div>
+
+    <section id="hero">
+
+        <div class="particles">
+
+        </div>
+
+        <div class="container">
+            <!-- <h1>PREQARIA</h1>
+            <h2>Associação Cultural</h2> -->
+            <img src="./images/logo.webp" alt="">
+            <p>Há 18 anos investigando a precariedade da existência humana</p>
+            <a href="#companhia" class="btn">Conheça nossa história</a>
+        </div>
+
+
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+
+
+    <section id="companhia">
+        <div class="container">
+            <h2>Companhia de Teatro</h2>
+            <p class="section-intro">Preqaria Cia de Teatro é um coletivo que investiga a existência humana utilizando
+                diversas linguagens como farsa, máscaras, palhaçaria, audiovisual, teatro performativo e a bufonaria.
+            </p>
+            <div class="content">
+                <div class="text">
+                    <p>A PreQaria Associação Cultural foi fundade em 14 de Julho de 2006 e desde então pratica uma arte
+                        engajada com temas universais da experiência humana. Nesta trajetória o grupo produziu treze
+                        espetáculos; um longa, dois medias e três curta-metragens, com os quais participou de festivais
+                        nacionais e internacionais, recebendo prêmios e realizando parcerias com artistas de renome
+                        internacional.</p>
+                    <p>Em Sete Lagoas - MG o trabalho do grupo impacta toda uma cadeia produtiva das artes seja na
+                        produção e apresentação de seus próprios espetáculos, seja na formação de novos artistas e
+                        técnicos, através da Escola Livre de Artes, fundada em 2009, seja na fruição e formação de
+                        espectadores/cidadãos através da programação do Centro Cultural Nacional - Teatro Preqaria,
+                        fundado em 2018, e da Temporada de Teatro de Sete Lagoas, que em 7 anos levou 60 mil pessoas ao
+                        teatro.
+                    </p>
+
+                    <button class="saiba-mais-btn" onclick="openModal('companhia')">Saiba Mais</button>
+                </div>
+                <div class="image">
+                    <img src="images/about.webp" alt="Preqaria em ação">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="espetaculos">
+        <div class="container">
+            <h2>Espetáculos em Repertório</h2>
+            <p class="section-intro">Desde 2006, a Preqaria vem construindo um repertório de espetáculos aclamados,
+                levando arte e cultura para diversos públicos, com produções que conquistaram reconhecimento nacional.
+            </p>
+
+            <div class="espetaculos-grid">
+                <!-- A Princesa Gaia -->
+                <div class="espetaculo">
+                    <div class="espetaculo-img" style="background-image: url('images/princesa-gaia.webp');"></div>
+                    <div class="espetaculo-content">
+                        <h3>A Princesa Gaia</h3>
+                        <p>Espetáculo infantil sobre consciência ambiental e a importância de preservar a natureza.</p>
+                        <div class="achievements">
+                            <span><i class="fas fa-ticket-alt"></i> Em repertório desde 2015</span>
+                            <span><i class="fas fa-users"></i> Mais de 10.000 espectadores</span>
+                        </div>
+                        <button class="show-gallery-btn" onclick="openModal('princesa')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Num Raio de Lua -->
+                <div class="espetaculo">
+                    <div class="espetaculo-img" style="background-image: url('images/gallery/lua/001.webp');"></div>
+                    <div class="espetaculo-content">
+                        <h3>Num Raio de Lua</h3>
+                        <p>Espetáculo infantil sobre imaginação e a magia de sonhar.</p>
+                        <div class="achievements">
+                            <span><i class="fas fa-ticket-alt"></i> Em repertório desde 2022</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Apresentações em diversas cidades</span>
+                        </div>
+                        <button class="show-gallery-btn" onclick="openModal('raio-lua')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Céu Constelado -->
+                <div class="espetaculo">
+                    <div class="espetaculo-img" style="background-image: url('images/ceu-estelado.webp');"></div>
+                    <div class="espetaculo-content">
+                        <h3>Céu Constelado</h3>
+                        <p>Sobre amor e guerras, com música ao vivo e uma narrativa envolvente.</p>
+                        <div class="achievements">
+                            <span><i class="fas fa-ticket-alt"></i> Em repertório desde 2022</span>
+                            <span><i class="fas fa-music"></i> Trilha sonora original ao vivo</span>
+                        </div>
+                        <button class="show-gallery-btn" onclick="openModal('ceu-constelado')">Ver Galeria</button>
+                    </div>
+                </div>
+                <!-- Aves e a Nova Babilônia Suspensa -->
+                <div class="espetaculo">
+                    <div class="espetaculo-img" style="background-image: url('images/avescapa.webp');"></div>
+                    <div class="espetaculo-content">
+                        <h3>Aves e a Nova Babilônia Suspensa</h3>
+                        <p>Uma jornada pela história e cultura afro-brasileira através do teatro.</p>
+                        <div class="achievements">
+                            <span><i class="fas fa-ticket-alt"></i> Em repertório desde 2023</span>
+                            <span><i class="fas fa-users"></i> Espetáculo de grande impacto social</span>
+                        </div>
+                        <button class="show-gallery-btn" onclick="openModal('aves')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Saga - Uma História do Povo Preto -->
+                <div class="espetaculo">
+                    <div class="espetaculo-img" style="background-image: url('images/gallery/saga/001.webp');"></div>
+                    <div class="espetaculo-content">
+                        <h3>Saga - Uma História do Povo Preto</h3>
+                        <p>Uma jornada pela história e cultura afro-brasileira através do teatro.</p>
+                        <div class="achievements">
+                            <span><i class="fas fa-ticket-alt"></i> Em repertório desde 2023</span>
+                            <span><i class="fas fa-users"></i> Espetáculo de grande impacto social</span>
+                        </div>
+                        <button class="show-gallery-btn" onclick="openModal('saga')">Ver Galeria</button>
+                    </div>
+                </div>
+            </div>
+            <h3 class="subcategory-title">Espetáculos da Trajetória do Grupo</h3>
+            <div class="shows-grid">
+                <!-- Qorpo Santo -->
+                <div class="show-card fade-in" data-show="qorpo-santo">
+                    <div class="show-card-img" style="background-image: url('images/qorpo-santo-2.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Qorpo Santo</h4>
+                        <p>(2006 - 2008)</p>
+                        <button class="show-gallery-btn" onclick="openModal('qorpo-santo')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Tribunal Quarto de Zona -->
+                <div class="show-card fade-in" data-show="tribunal">
+                    <div class="show-card-img" style="background-image: url('images/quarto-de-zona.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Tribunal Quarto de Zona</h4>
+                        <p>(2008 - 2009)</p>
+                        <button class="show-gallery-btn" onclick="openModal('tribunal')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Nosso Estranho Amor -->
+                <div class="show-card fade-in" data-show="estranho-amor">
+                    <div class="show-card-img" style="background-image: url('images/capaestranho.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Nosso Estranho Amor</h4>
+                        <p>(2009 - 2021)</p>
+                        <button class="show-gallery-btn" onclick="openModal('estranho-amor')">Ver Galeria</button>
+                    </div>
+                </div>
+
+
+
+                <!-- Fausto(s!) -->
+                <div class="show-card fade-in" data-show="fausto">
+                    <div class="show-card-img" style="background-image: url('images/fausto.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Fausto(s!)</h4>
+                        <p>(2010 - 2016)</p>
+                        <button class="show-gallery-btn" onclick="openModal('fausto')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Conversa Séria de Calcinha e Soutien -->
+                <div class="show-card fade-in" data-show="conversa">
+                    <div class="show-card-img" style="background-image: url('images/calcinha-e-soutien.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Conversa Séria de Calcinha e Soutien</h4>
+                        <p>(2011 - 2016)</p>
+                        <button class="show-gallery-btn" onclick="openModal('conversa')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Palhaços -->
+                <div class="show-card fade-in" data-show="palhacos">
+                    <div class="show-card-img" style="background-image: url('images/palhacos.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Palhaços</h4>
+                        <p>(2011 - 2021)</p>
+                        <button class="show-gallery-btn" onclick="openModal('palhacos')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Estrada Adentro -->
+                <div class="show-card fade-in" data-show="estrada">
+                    <div class="show-card-img" style="background-image: url('images/gallery/estrada/2.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Pela Estrada Adentro</h4>
+                        <p>(2012 - 2013)
+                        </p>
+                        <button class="show-gallery-btn" onclick="openModal('estrada')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- A Praça Dr. Sem Graça -->
+                <div class="show-card fade-in" data-show="praca">
+                    <div class="show-card-img" style="background-image: url('images/praca-sem-graca.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>A Praça Dr. Sem Graça</h4>
+                        <p>(2013 - 2016)</p>
+                        <button class="show-gallery-btn" onclick="openModal('praca')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Amor -->
+                <div class="show-card fade-in" data-show="amor">
+                    <div class="show-card-img" style="background-image: url('images/amor.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Amor</h4>
+                        <p>(2017 - 2021)</p>
+                        <button class="show-gallery-btn" onclick="openModal('amor')">Ver Galeria</button>
+                    </div>
+                </div>
+
+                <!-- Tartufo's 80 -->
+                <div class="show-card fade-in" data-show="tartufo">
+                    <div class="show-card-img" style="background-image: url('images/tartufocapa.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>Tartufo's 80</h4>
+                        <p>(2018 - 2023)</p>
+                        <button class="show-gallery-btn" onclick="openModal('tartufo')">Ver Galeria</button>
+                    </div>
+                </div>
+
+
+
+                <!-- As Alegres Comadres de Windsor -->
+                <div class="show-card fade-in" data-show="windsor">
+                    <div class="show-card-img" style="background-image: url('images/windsorcapa.webp');"></div>
+                    <div class="show-card-content">
+                        <h4>As Alegres Comadres de Windsor</h4>
+                        <p>(2017 - 2023)</p>
+                        <button class="show-gallery-btn" onclick="openModal('windsor')">Ver Galeria</button>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+            </div>
+
+            <div class="cinema">
+                <h4>Cinema</h4>
+                <p>Além da pesquisa teatral, o grupo desenvolveu trabalhos cinematográficos como "Waterapoc" (2009),
+                    "Humanamente Mefisto" (2005), "Almir não sabe morrer" (2024) e "Coisa Feita pelo Coração" (2025).
+                </p>
+                <div class="cinema-gallery">
+                    <div class="cinema-item">
+                        <div class="cinema-img-container" onclick="openModal('cinema-waterapoc')">
+                            <img src="images/gallery/waterapoc/001.webp" alt="Waterapoc">
+                            <div class="cinema-overlay">
+                                <span>Waterapoc (2009)</span>
+                            </div>
+                        </div>
+                        <a href="https://youtu.be/vk5vSuwUD6I?si=8EBZcYtUUBcOeYOt" target="_blank" class="watch-now-btn">Assista agora</a>
+                    </div>
+                    <div class="cinema-item">
+                        <div class="cinema-img-container" onclick="openModal('cinema-pipoca')">
+                            <img src="images/gallery/mefisto/001.webp" alt="Humanamente Mefisto">
+                            <div class="cinema-overlay">
+                                <span>Humanamente Mefisto (2005)</span>
+                            </div>
+                        </div>
+                        <a href="https://youtu.be/DDtgDbgtVnU?si=_4m4MDAMGXfYLENh" target="_blank" class="watch-now-btn">Assista agora</a>
+                    </div>
+                    <div class="cinema-item" onclick="openModal('cinema-morrer')">
+                        <img src="images/Almir.webp" alt="Almir não sabe morrer">
+                        <div class="cinema-overlay">
+                            <span>Almir não sabe morrer (2024)</span>
+                        </div>
+                    </div>
+                    <div class="cinema-item" onclick="openModal('cinema-outros-dias')">
+                        <img src="images/coracao.webp" alt="Coisa Feita pelo Coração">
+                        <div class="cinema-overlay">
+                            <span>Coisa Feita pelo Coração (2025)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal para a seção Companhia -->
+        <div id="companhiaModal" class="modal">
+            <div class="modal-content companhia-modal">
+                <span class="close" onclick="closeModal('companhia')">&times;</span>
+                <div class="modal-companhia-container">
+                    <div class="modal-companhia-image">
+                        <img src="images/fausto.webp" alt="Preqaria em ação">
+                    </div>
+                    <div class="modal-companhia-text">
+                        <h3>Principais prêmios e realizações: </h3>
+                        <ul>
+                            <li>O grupo foi fundado em 2006 com o espetáculo QORPO SANTO que venceu 5 Prêmios no FETO
+                                BH, incluindo Melhor Espetáculo, Melhor direção e Melhor Ator.</li>
+                            <li>Em Dezembro de 2006 o grupo estreou o curta metragem “Humanamente Mefisto”, integrando a
+                                programação do Cineclube Curta Circuito no Cine Humberto Mauro do Palácio das Artes.
+                            </li>
+                            <li>Em 2008 ganhou o Prêmio Funarte Miriam Muniz com o espetáculo NOSSO ESTRANHO AMOR,
+                                estreado em 2009 quando foi indicado ao prêmio Sated MG nas categorias Melhor Direção,
+                                Melhor Atriz e Melhor Cenário. A peça ocupou os aparelhos da CAIXA CULTURAL vencendo seu
+                                edital de patrocínio, participou da Mostra Oficial do Festival de Curitiba e continuou
+                                no repertório da companhia por 12 anos com mais de 200 apresentações em 5 estados
+                                brasileiros.
+                            </li>
+                            <li>Em 2009 o grupo estreou seu terceiro Curta-metragem WATERAPOC que participou do 17º
+                                Gramado Cine Vídeo, e do Cine Neblina – Festival Latinoamericano de Cinema no Chile,
+                                entre outras mostras.</li>
+                            <li>Em 2009 o grupo fundou a ESCOLA LIVRE DE ARTES de Sete Lagoas – MG que vem transformando
+                                a realidade teatral da cidade. Mais de 3400 pessoas já passaram pela escola entre alunos
+                                regulares e alunos esporádicos participantes de Oficinas Curtas ligadas ao universo das
+                                artes.</li>
+                            <li>Em 2010 ganhou o Prêmio Funarte Miriam Muniz com o espetáculo FAUSTO(S!) vencedor do
+                                Prêmio SINPARC na categoria Melhor Iluminação e indicado para Melhor Direção, a peça
+                                participou de diversos festivais e integrou o projeto “Trilha BDMG Cultural”, em 2012.
+                            </li>
+                            <li>Em 2011 estreou CONVERSA SÉRIA DE CALCINHA E SOUTIEN participando da Mostra Cena
+                                Espetáculo do Festival de Cenas Curtas do Galpão Cine Horto e PALHAÇOS que seguiu em
+                                repertório do grupo por 10 anos, se apresentando em festivais de 4 estados brasileiros.
+                            </li>
+                            <li>EM 2012 estreou em parceria com a Asas Produções o espetáculo PELA ESTRADA ADENTRO
+                                indicado em 9 Categorias no Prêmio SINPARC, entre elas Melhor Espetáculo, Melhor
+                                Direção, Melhor Atriz e Melhor Ator.</li>
+                            <li>Desde 2014 a Preqaria Cia de Teatro realiza a TEMPORADA DE TEATRO DE SETE LAGOAS, um
+                                festival com 8 meses de duração que em 6 edições levou mais de 60 MIL ESPECTADORES à
+                                espetáculos de diferentes linguagens.</li>
+                            <li>Desde 2014 a Preqaria Cia de Teatro realiza a TEMPORADA DE TEATRO DE SETE LAGOAS, um
+                                festival com 8 meses de duração que em 6 edições levou mais de 60 MIL ESPECTADORES à
+                                espetáculos de diferentes linguagens. </li>
+                            <li>Desde 2014 a Preqaria Cia de Teatro realiza a TEMPORADA DE TEATRO DE SETE LAGOAS, um
+                                festival com 8 meses de duração que em 6 edições levou mais de 60 MIL ESPECTADORES à
+                                espetáculos de diferentes linguagens.</li>
+                            <li>A partir de 2014 a ESCOLA LIVRE DE ARTES passa a oferecer cursos de Teatro, Canto, Dança
+                                e Musicalização em bairros periféricos da cidade, além de atuar de maneira integrada com
+                                entidades sociais como a Casa de Idosos Dona Dochinha e o Centro Socioeducativo para
+                                Menores Infratores.</li>
+                            <li>Em 2015, por conta do trabalho contínuo de FORMAÇÃO DE ARTISTAS E PÚBLICO a Prefeitura
+                                Municipal de Sete Lagoas concedeu ao grupo o título de UTILIDADE PÚBLICA MUNICIPAL.</li>
+                            <li>Ainda em 2015 o grupo estreou o espetáculo A PRINCESA GAIA indicado ao Prêmio SINPARC
+                                nas categorias Melhor Atriz e Melhor Ator. O espetáculo já se apresentou mais de 100
+                                vezes em 4 estados brasileiros e segue em repertório.</li>
+                            <li>Em 2017 e 2018 estreou os espetáculos AMOR, AS ALEGRES COMADRES DE WINDSOR e TARTUFO"S
+                                80, que estiveram em festivais de 4 estados brasileiros.
+                            </li>
+                            <li>Em 2018 inaugurou o CENTRO CULTURAL NACIONAL TEATRO PREQARIA, o primeiro Teatro de Sete
+                                Lagoas que continua recebendo eventos de Cinema, Literatura, Teatro, Dança, Música,
+                                Literatura, Artesanato e Artes Visuais.</li>
+                            <li>Entre 2020 e 2021 realizou durante a pandemia de Corona Vírus mais de 150 encontros do
+                                SARAU POETIQO ao vivo e on-line, com participação de poetas, escritores e artistas de 13
+                                estados brasileiros e outros países. </li>
+                            <li>Como fruto da experiência on-line o grupo realizou em 2021 o espetáculo SARAU DA PALAVRA
+                                EXPANDIDA, pelo Instituto Cultural Vale.</li>
+
+                            <li>Em 2022 a Preqaria Associação Cultural levou uma estande para a 2ª Bienal do Livro de
+                                Sete Lagoas com publicações dos autores participantes do SARAU POETIQO que realizou um
+                                edição presencial no evento.</li>
+                            <li>Ainda em 2022 estreou os espetáculos NUM RAIO DE LUA e CÉU CONSTELADO que seguem em
+                                repertório por festivais de Minas Gerais com grande sucesso de público.</li>
+
+                            <li>Em 2023 o espetáculo A PRINCESA GAIA participou do Trilha BDMG Cultual nas cidades
+                                mineiras de São João Del Rei, Unaí e Três Marias.
+                            </li>
+                            <li>Em 2024 o grupo estreia SAGA – UMA HISTÓRIA DO POVO PRETO, se apresentando em Esmeraldas
+                                MG, Sete Lagoas MG, Vitória ES e Belo Horizonte MG para mais de 5000 pessoas. Participou
+                                do Projeto Zás exibindo os espetáculos SAGA e NUM RAIO DE LUA ao vivo na TV Assembleia.
+                                Estreou o espetáculo itinerante AVES – E A NOVA BABILÔNIA SUSPENSA em sua sede em Sete
+                                Lagoas.</li>
+                            <li>Ainda em 2024 realizou em parceria com a CMK o longa metragem “Sombras do Passado” com
+                                direção de Guto Aerephe.</li>
+                            <li>Em 2025 o grupo segue com apresentações dos espetáculos A PRINCESA GAIA, SAGA - Uma
+                                história do Povo Preto, NUM RAIO DE LUA e AVES – e a Nova Babilônia Suspensa; atingindo
+                                a marca de 6.000 espectadores através do Projeto Escola no Teatro.</li>
+                            <li>Ainda em 2025 a Preqaria Cia de Teatro estreia os médias metragens "Almir não Sabe
+                                Morrer", em parceria com a Quixote Produções e "Coisa Feita pelo Coração" em parceria
+                                com a Maskecine Produções.</li>
+
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal para galerias de imagens -->
+        <div id="galleryModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+                <div class="modal-container">
+                    <div class="modal-left">
+                        <div id="modalGallery" class="modal-gallery">
+                            <!-- Imagens serão inseridas aqui via JavaScript -->
+                        </div>
+                        <div class="modal-nav">
+                            <button onclick="changeImage(-1)"><i class="fas fa-chevron-left"></i></button>
+                            <span id="imageCounter">1 / 5</span>
+                            <button onclick="changeImage(1)"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="modal-right">
+                        <h3 id="modalTitle">Título do Espetáculo</h3>
+                        <div class="modal-tabs">
+                            <button id="tabFicha" class="tab-button active" onclick="showTab('ficha')">Ficha
+                                Técnica</button>
+                            <button id="tabApresentacao" class="tab-button" onclick="showTab('apresentacao')">Saiba
+                                Mais</button>
+                        </div>
+                        <div class="content-container">
+                            <div id="fichaContent" class="tab-content">
+                                <p id="fichaTecnica" class="ficha-tecnica"></p>
+                            </div>
+                            <div id="apresentacaoContent" class="tab-content" style="display: none;">
+                                <p id="textoApresentacao" class="texto-apresentacao"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="proximos-espetaculos" class="proximos-espetaculos">
+        <div class="container">
+            <h2>Em Breve</h2>
+            <p class="section-intro">Fique atento às próximas produções da Preqaria que estão em desenvolvimento e
+                chegarão em breve aos palcos.</p>
+
+            <div class="proximos-grid">
+                <div class="proximo-espetaculo" onclick="openModal('vento')" style="cursor: pointer;">
+                    <div class="proximo-img" style="background-image: url('./images/gallery/vento/005.webp');"></div>
+                    <h3>Eu sou o vento</h3>
+                    <p>Uma nova produção que explora as profundezas da existência humana através de uma narrativa
+                        poética e envolvente.</p>
+                    <div class="em-breve">
+                        <span>Saiba Mais</span>
+                    </div>
+                </div>
+
+                <div class="proximo-espetaculo" onclick="openModal('peter')" style="cursor: pointer;">
+                    <div class="proximo-img" style="background-image: url('./images/gallery/peter/001.webp');"></div>
+                    <h3>Peter Lund - Viagem ao Brasil Profundo</h3>
+                    <p>Uma jornada imersiva pelas raízes culturais brasileiras, revelando a riqueza e diversidade do
+                        nosso país.</p>
+                    <div class="em-breve">
+                        <span> Saiba Mais</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="centro-cultural">
+        <div class="container">
+            <h2>Centro Cultural</h2>
+            <p class="section-intro">Desde 2018, o Centro Cultural Nacional - Teatro Preqaria tem sido um espaço de
+                referência para a arte e cultura em Sete Lagoas, abrigando diversas manifestações artísticas e
+                promovendo a integração da comunidade.</p>
+            <div class="content">
+                <div class="image">
+                    <img src="images/fachada.webp" alt="Centro Cultural Nacional - Teatro Preqaria">
+                </div>
+                <div class="text">
+                    <p>Desde 2009 a sede da Preqaria Cia de Teatro e da Escola Livre vem atuando como um Centro Cultural
+                        com aulas e apresentações artísticas e intensa participação da comunidade.</p>
+                    <p>Em 2018 o grupo foi para um novo endereço fundando o "Centro Cultural Nacional - Teatro
+                        Preqaria", que é um espaço multiuso preparado para receber encontros culturais, cursos e
+                        espetáculos artísticos.</p>
+                    <p>Trata-se de um espaço alternativo que abriga a arte produzida em Sete Lagoas, mas que também
+                        recebe produções de dança, música, capoeira, cinema, teatro e literatura de todo o país.</p>
+                    <h3>Localização</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua Aleixo Lanza, 41 - Canaã, Sete Lagoas - MG</p>
+                    <a href="https://maps.app.goo.gl/bf98WPgcmPb2W3VBA" class="btn" target="_blank">Saiba mais sobre locação</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="escola-arte">
+        <div class="container">
+            <h2>Escola Livre de Artes</h2>
+            <p class="section-intro">Em 2009, a Preqaria fundou em Sete Lagoas - MG a Escola Livre de Artes que
+                transformou a realidade artística da cidade. Mais de 2200 pessoas já passaram pela escola nos cursos
+                regulares.</p>
+
+            <div class="cursos">
+                <div class="curso">
+                    <i class="fas fa-theater-masks"></i>
+                    <h3>Formação Teatral</h3>
+                    <p>Cursos para iniciantes e avançados, com foco em técnicas de interpretação, expressão corporal e
+                        construção de personagens.</p>
+                    <h4>Turmas</h4>
+                    <ul>
+                        <li>Iniciação Teatral</li>
+                        <li>Teatro para Crianças</li>
+                        <li>Formação Teatral Avançada</li>
+                    </ul>
+                </div>
+
+                <div class="curso">
+                    <i class="fas fa-music"></i>
+                    <h3>Música</h3>
+                    <p>Desenvolvimento musical, técnicas vocais e instrumentais para diferentes níveis de experiência.
+                    </p>
+                    <h4>Turmas</h4>
+                    <ul>
+                        <li>Musicalização</li>
+                        <li>Canto</li>
+                        <li>Percussão</li>
+                    </ul>
+                </div>
+
+                <div class="curso">
+                    <i class="fas fa-running"></i>
+                    <h3>Dança</h3>
+                    <p>Expressão corporal, ritmos diversos e técnicas de dança para todas as idades.</p>
+                    <h4>Turmas</h4>
+                    <ul>
+                        <li>Dança Livre</li>
+                        <li>Expressão Corporal</li>
+                        <li>Oficinas Especiais</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="formatura">
+                <h3 class="subcategory-title"
+                    style="margin: 60px 0 30px; text-align: center; font-size: 2rem; color: var(--secondary-color); position: relative; padding-bottom: 15px;">
+                    ESPETÁCULOS DE FORMATURA
+                   
+                </h3>
+                <div class="shows-grid" style="margin-top: 20px;">
+                    <!-- Formatura 1 -->
+                    <div class="show-card fade-in" data-show="agreste">
+                        <div class="show-card-img" style="background-image: url('images/gallery/agreste/018.webp');">
+                        </div>
+                        <div class="show-card-content">
+                            <h4>Agreste (2011)</h4>
+                            <p>Uma jornada emocionante pelos sonhos e desafios da formatura.</p>
+                            <button class="show-gallery-btn" onclick="openModal('agreste')">Ver Galeria</button>
+                        </div>
+                    </div>
+
+                    <!-- Formatura 2 -->
+                    <!-- <div class="show-card fade-in" data-show="verao">
+                        <div class="show-card-img" style="background-image: url('images/gallery/formatura/2.webp');">
+                        </div>
+                        <div class="show-card-content">
+                            <h4>Sonho de Uma Noite de Verão (2014)</h4>
+                            <p>Amizades que se formam e permanecem para sempre.</p>
+                            <button class="show-gallery-btn" onclick="openModal('verao')">Ver Galeria</button>
+                        </div>
+                    </div> -->
+
+                    <!-- Formatura 3 -->
+                    <div class="show-card fade-in" data-show="estranho">
+                        <div class="show-card-img" style="background-image: url('images/gallery/josefk/011.webp');">
+                        </div>
+                        <div class="show-card-content">
+                            <h4>O estranho Julgamento de Josef K (2018)</h4>
+                            <p>O começo de uma nova jornada cheia de possibilidades.</p>
+                            <button class="show-gallery-btn" onclick="openModal('estranho')">Ver Galeria</button>
+                        </div>
+                    </div>
+
+                    <!-- Formatura 4 -->
+                    <div class="show-card fade-in" data-show="essencias">
+                        <div class="show-card-img" style="background-image: url('images/gallery/essencias/001.webp');">
+                        </div>
+                        <div class="show-card-content">
+                            <h4>Essencias (2022)</h4>
+                            <p>Os melhores momentos que ficarão para sempre em nossas memórias.</p>
+                            <button class="show-gallery-btn" onclick="openModal('essencias')">Ver Galeria</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+            <div class="projeto-social">
+                <h3>Projeto Arte Concreta</h3>
+                <p>"Arte Concreta" é um projeto social realizado desde 2015, com aulas gratuitas para crianças,
+                    jovens e
+                    adultos em comunidades carentes de Sete Lagoas. Os cursos levam protagonismo aos alunos
+                    trabalhando
+                    diretamente na autoestima com cursos de Teatro, Musicalização, Dança e Canto.</p>
+                <p>Atualmente, a escola tem 160 alunos regulares, incluindo 100 alunos carentes através do projeto
+                    "Arte
+                    Concreta", além de alunos esporádicos participantes de Oficinas e Workshops ligados ao universo
+                    teatral.</p>
+            </div>
+
+            <a href="https://wa.me/5531988944243?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20saber%20mais%20e%20me%20inscrever%20no%20Projeto%20Arte%20Concreta.
+" class="btn fade-in" target="_blank">Inscreva-se em nossos cursos</a>
+        </div>
+    </section>
+
+    <section id="empresarial">
+        <div class="container">
+            <h2>Formação de Público</h2>
+            <p class="section-intro">Desde 2014, a Preqaria tem desenvolvido projetos voltados para a formação de
+                público, com iniciativas que já alcançaram mais de 40 mil espectadores em Sete Lagoas e região.</p>
+            <div class="content">
+                <div class="text">
+                    <h3>Temporada de Teatro de Sete Lagoas</h3>
+                    <p>Desde 2014 a "Temporada de Teatro de Sete Lagoas" vem trabalhando na formação de público na
+                        cidade, atingindo em 6 (seis) edições a marca de 40 mil espectadores.</p>
+                    <p>O Festival inova porque tem duração de 8 (oito) meses com peças de várias linguagens artísticas.
+                        Como as apresentações acontecem a cada 15 dias, o público foi se habituando a comparecer aos
+                        espetáculos que atingem até mil espectadores por sessão.</p>
+
+                    <h3>Curta Teatro - Festival de Cenas Curtas</h3>
+                    <p>O "Curta Teatro - Festival de Cenas Curtas de Sete Lagoas" é um festival que permite a
+                        experimentação de linguagem e intercâmbio entre artistas e grupos de todo o país, recebendo
+                        inclusive artistas estrangeiros da Europa e América Latina.</p>
+                    <p>Teatro-dança, Teatro Popular, Teatro de Rua, Palhaços, Máscaras, Teatro Performativo, Teatro
+                        Manifesto, Teatro Musical, Teatro de Sombras são algumas das linguagens exploradas nos 5 (cinco)
+                        anos do festival.</p>
+                    <a href="https://wa.me/5531988944243?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20festivais." class="btn" target="_blank">Saiba mais sobre os festivais</a>
+                </div>
+                <div class="image">
+                    <img src="images/festival.webp" alt="Festival de Teatro">
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <span class="stat-number" data-count="40000">0+</span>
+                    <span class="stat-label">Espectadores na Temporada de Teatro</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <span class="stat-number" data-count="460">0+</span>
+                    <span class="stat-label">Artistas participantes</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <span class="stat-number" data-count="60000">0+</span>
+                    <span class="stat-label">Espectadores em espetáculos gratuitos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="section-intro">Estamos disponíveis para responder a todas as suas dúvidas, receber sugestões ou
+                discutir possíveis parcerias. Entre em contato conosco!</p>
+            <div class="contact-content content">
+                <div class="contact-info text">
+                    <h3>Informações de Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Endereço: Rua Aleixo Lanza, 41 - Canaã, Sete Lagoas - MG
+                    </p>
+                    <p><i class="fas fa-phone"></i> Telefone: (31) 98894-4243</p>
+                    <p><i class="fas fa-envelope"></i> Email: contato@preqaria.com.br</p>
+                    <p><i class="fas fa-globe"></i> Site: www.preqariateatro.com.br</p>
+                    <div class="social-media">
+                        <a href="https://www.facebook.com/preqaria/" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/preqariaciadeteatro/" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@PreqariaCiadeTeatro/" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envie uma Mensagem</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto">
+                                <option value="escola">Escola de Arte</option>
+                                <option value="centro-cultural">Centro Cultural</option>
+                                <option value="empresarial">Apresentações Empresariais</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.webp" alt="Logo Preqaria">
+                </div>
+                <div class="footer-links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#companhia">Companhia</a></li>
+                        <li><a href="#espetaculos">Espetáculos</a></li>
+                        <li><a href="#centro-cultural">Centro Cultural</a></li>
+                        <li><a href="#escola-arte">Escola de Arte</a></li>
+                        <li><a href="#empresarial">Apresentações Empresariais</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Entrar em contato</h3>
+                    <a
+                        href="https://api.whatsapp.com/send?phone=5531988944243&text=Ol%C3%A1%2C%20quero%20mais%20informa%C3%A7%C3%B5es%2C%20vim%20pelo%20site!">
+                        <button type="submit">Clique aqui</button>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Preqaria Associação Cultural. Todos os direitos reservados.</p>
+                <p class="developer-credit">Desenvolvido por <a href="https://freelings.com.br" target="_blank" rel="noopener noreferrer">Freelings 2025</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
